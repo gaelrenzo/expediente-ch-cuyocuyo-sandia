@@ -142,5 +142,8 @@ Todos declarados en la tabla de supuestos del 05-D; se reemplazan por el EMS cua
 - En la avenida, el deslizamiento del barraje cumple gracias al empuje pasivo del dentellón de aguas abajo (sin él, FS = 0.54).
 - Muros de 10.8 m de alto y losa de la poza de 2.3 m: revisar en los planos de la bocatoma.
 
-**Pendiente:** compilar el Vol. 05-D (esta máquina no tiene TeX Live; falta el sí para instalarlo), agregarlo al índice del
-Vol. 00 y a `EXPEDIENTE_COMPLETO.pdf`; resto según `PLAN_CIERRE.md`.
+**Compilación:** Vol. 05-D compilado con pdfLaTeX (TeX Live de Ubuntu con `texlive-lang-spanish`): 10 páginas, sin errores
+ni líneas fuera de margen. Se corrigió `comun/estilo_expediente.sty`: el título de las cajas "Nota" y "Criterio de diseño"
+salía en blanco sobre blanco (invisible); ahora es negro. Los demás volúmenes toman la corrección al recompilarlos.
+
+**Pendiente:** agregar el 05-D al índice del Vol. 00 y a `EXPEDIENTE_COMPLETO.pdf`; resto según `PLAN_CIERRE.md`.
