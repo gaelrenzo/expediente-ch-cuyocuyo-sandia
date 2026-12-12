@@ -1,8 +1,7 @@
 # Plan de cierre del expediente — PCH Inambari–Limbani
 
 > Entrega al Ing. Gregorio Meza Marocho: **cierre del Aula Virtual el viernes 18 de diciembre de 2026 a las 23:00**
-> (1 solo intento, archivo de 100 MB como máximo), según el evento de entrega del calendario de Renzo. En el canal se había
-> dicho sábado 19: **por confirmar en el Aula Virtual**. Mientras no se confirme, se planifica para el viernes.
+> (1 solo intento, archivo de 100 MB como máximo). Renzo lo confirmó el 12-dic (antes se había anotado sábado 19).
 > Contenido congelado el **miércoles 16 a las 20:00**; el jueves 17 es solo para compilar y revisar, y el viernes 18 se sube
 > el archivo con margen (antes de las 18:00), porque hay un solo intento.
 >

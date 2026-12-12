@@ -187,4 +187,4 @@ sitios del Vol. 01 usa su propio modelo de costos y no recoge el aumento de la b
 - El evento de entrega del calendario de Renzo dice que el Aula Virtual cierra el **viernes 18-dic a las 23:00**, con un solo
   intento y 100 MB como máximo; el plan usaba el sábado 19. Versión alternativa de `PLAN_CIERRE.md`: congelar el miércoles 16
   a las 20:00, compilar el jueves 17 y subir el viernes 18 antes de las 18:00. `EXPEDIENTE_COMPLETO.pdf` pesa 16 MB.
-- Pendiente: Renzo confirma la fecha real en el Aula Virtual; si es el viernes, fusionar esta rama.
+- Renzo confirmó el 12-dic que el cierre es el viernes 18 a las 23:00.
